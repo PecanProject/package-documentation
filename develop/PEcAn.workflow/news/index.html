@@ -35,7 +35,8 @@
 <h2 class="pkg-version" data-toc-text="1.10.0.9000" id="pecanworkflow-11009000">PEcAn.workflow 1.10.0.9000<a class="anchor" aria-label="anchor" href="#pecanworkflow-11009000"></a></h2>
 <div class="section level3">
 <h3 id="changed-1-10-0-9000">Changed<a class="anchor" aria-label="anchor" href="#changed-1-10-0-9000"></a></h3>
-<ul><li>
+<ul><li>Breaking: <code><a href="../reference/runModule.run.write.configs.html">runModule.run.write.configs()</a></code> no longer saves <code>env.samples</code> to <code>samples.Rdata</code>. <code><a href="../reference/run.write.configs.html">run.write.configs()</a></code> still reads files that contain it (#4225, @aarmens702-hub).</li>
+<li>
 <code><a href="../reference/run.write.configs.html">run.write.configs()</a></code> now requires <code>samples</code> to contain an <code>ensemble.samples</code> (as was already required for <code>sa.samples</code>) and no longer re-draws it from <code>trait.samples</code>. (#4185)</li>
 <li>
 <code><a href="../reference/runModule.run.write.configs.html">runModule.run.write.configs()</a></code> with <code>overwrite = TRUE</code> now replaces <code>runs_manifest.csv</code> for multisite settings, as it does <code>runs.txt</code>. Previously every rerun appended a second copy of each row.</li>

@@ -87,8 +87,8 @@ Pass <code>outdir = NULL</code> to skip the save entirely; the pure
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>Named list with 5 elements: <code>trait.samples</code>, <code>sa.samples</code>,
-<code>ensemble.samples</code>, <code>runs.samples</code>, <code>env.samples</code>. Returned invisibly.</p>
+    <p>Named list with 4 elements: <code>trait.samples</code>, <code>sa.samples</code>,
+<code>ensemble.samples</code>, <code>runs.samples</code>. Returned invisibly.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
@@ -105,17 +105,16 @@ independent samples are drawn from <code>post.distns</code>.</p></dd>
 
 
 </dl><p><strong>File-based side effects (saved to <code>settings$outdir</code>):</strong></p><dl><dt><code>samples.Rdata</code></dt>
-<dd><p>When <code>outdir</code> is non-<code>NULL</code> (the default), bundles 5 objects:</p><ul><li><p><code>trait.samples</code> - Named list (PFT -&gt; trait -&gt; numeric vector of
+<dd><p>When <code>outdir</code> is non-<code>NULL</code> (the default), bundles 4 objects:</p><ul><li><p><code>trait.samples</code> - Named list (PFT -&gt; trait -&gt; numeric vector of
 length <code>iterations</code>). Raw MCMC or prior-sampled values.</p></li>
 <li><p><code>sa.samples</code> - Named list (PFT -&gt; matrix[n_quantiles x
 n_traits]). Quantile-based samples for sensitivity analysis.</p></li>
 <li><p><code>ensemble.samples</code> - Named list (PFT -&gt; data frame[ensemble.size
 x n_traits]). Subsampled parameter sets for ensemble runs.</p></li>
-<li><p><code>env.samples</code> - Currently empty list (reserved for
-environmental samples).</p></li>
 <li><p><code>runs.samples</code> - Currently empty list (reserved for run
 metadata).</p></li>
-</ul></dd>
+</ul><p>Files from older versions also contain <code>env.samples</code>, an always-empty
+list that nothing reads.</p></dd>
 
 
 </dl><p><strong>Downstream contract:</strong> <code>samples.Rdata</code> is loaded by <code>run.write.configs</code>

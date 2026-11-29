@@ -32,6 +32,11 @@
     </div>
 
     <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.9.0.9000" id="pecanlpjguess-1909000">PEcAn.LPJGUESS 1.9.0.9000<a class="anchor" aria-label="anchor" href="#pecanlpjguess-1909000"></a></h2>
+<ul><li>
+<code><a href="../reference/write.config.LPJGUESS.html">write.config.LPJGUESS()</a></code> now indexes <code>trait.values</code> by PFT name instead of by position, so a PFT with no sampled traits no longer affects alignment of every PFT after it (#4225, @aarmens702-hub).</li>
+</ul></div>
+    <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.9.0" id="pecanlpjguess-190">PEcAn.LPJGUESS 1.9.0<a class="anchor" aria-label="anchor" href="#pecanlpjguess-190"></a></h2>
 <ul><li>model2netcdf.LPJGUESS no longer writes separate <code>&lt;year&gt;.nc.var</code> files for every year of output. Use <code><a href="https://rdrr.io/pkg/PEcAn.utils/man/nc_write_varfiles.html" class="external-link">PEcAn.utils::nc_write_varfiles()</a></code> to create these as needed.</li>
 <li>Support for model restarts via new functions read.restart.LPJGUESS, read.binary.LPJGUESS, write.restart.LPJGUESS and write.binary.LPJGUESS (#3533, @yinghaoSunn)</li>

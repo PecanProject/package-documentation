@@ -33,7 +33,9 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.7.5.9000" id="pecanjules-1759000">PEcAn.JULES 1.7.5.9000<a class="anchor" aria-label="anchor" href="#pecanjules-1759000"></a></h2>
-<ul><li>Removed <code>tests/Rcheck_reference.log</code>, which was used to ignore historic check messages that have now been fixed.</li>
+<ul><li>
+<code><a href="../reference/write.config.JULES.html">write.config.JULES()</a></code> no longer assumes the last element of <code>trait.values</code> is <code>env</code>. Previously it ignored the traits of the last PFT in any list without <code>env</code> (#4225, @aarmens702-hub).</li>
+<li>Removed <code>tests/Rcheck_reference.log</code>, which was used to ignore historic check messages that have now been fixed.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.7.5" id="pecanjules-175">PEcAn.JULES 1.7.5<a class="anchor" aria-label="anchor" href="#pecanjules-175"></a></h2>

@@ -34,6 +34,8 @@
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.10.0.9000" id="pecansipnet-11009000">PEcAn.SIPNET 1.10.0.9000<a class="anchor" aria-label="anchor" href="#pecansipnet-11009000"></a></h2>
 <ul><li>
+<code>write.config.SIPNET</code> output changes for new sample sets when <code>leafC</code> is sampled. The code here is unchanged: sample sets no longer contain an empty <code>env</code> entry (see PEcAn.uncertainty), which used to recalculate some leaf parameters with <code>leafC</code> fixed at 0.48 (#4225, @aarmens702-hub).</li>
+<li>
 <code>write_segmented_configs.SIPNET</code> now merges consecutive segments with the same PFT to avoid unnecessary SIPNET restarts (#4129).</li>
 <li>
 <code>write.config.SIPNET</code>: Fixed initial LAI being too low when <code>leaf_carbon_content</code> is read from an initial condition file (#4205).</li>
