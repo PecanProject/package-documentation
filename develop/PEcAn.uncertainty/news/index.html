@@ -34,6 +34,10 @@
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.9.0.9000" id="pecanuncertainty-1909000">PEcAn.uncertainty 1.9.0.9000<a class="anchor" aria-label="anchor" href="#pecanuncertainty-1909000"></a></h2>
 <ul><li>
+<code><a href="../reference/get.ensemble.samples.html">get.ensemble.samples()</a></code> now samples parameters jointly by default: each ensemble member takes all parameters of a PFT from one randomly drawn row of that PFT’s samples. Set the new argument <code>independent = TRUE</code> to sample every parameter independently with <code>method</code>, the old default (#4238).</li>
+<li>
+<code><a href="../reference/get.ensemble.samples.html">get.ensemble.samples()</a></code> matches <code>param.names</code> to PFTs by name, not position, and errors when parameters sampled jointly differ in length instead of returning truncated or <code>NA</code> draws (#4238).</li>
+<li>
 <code><a href="../reference/read.ensemble.output.html">read.ensemble.output()</a></code> uses <code>NA</code> for missing variables, so each member’s result uses only its own output (#4204).</li>
 <li>
 <code>generate_joint_ensemble_design(sobol = TRUE)</code> now errors when an input is sampled by <code>"looping"</code> or parameters by <code>"halton"</code> or <code>"sobol"</code>. These split into dependent <code>X1</code> and <code>X2</code> halves and gave wrong Sobol indices (#4134).</li>

@@ -52,7 +52,7 @@ directly, with no file I/O and no database calls.</p>
 <span>  ens.sample.method <span class="op">=</span> <span class="st">"uniform"</span>,</span>
 <span>  sa_quantiles <span class="op">=</span> <span class="cn">NULL</span>,</span>
 <span>  do_ensemble <span class="op">=</span> <span class="cn">TRUE</span>,</span>
-<span>  independent <span class="op">=</span> <span class="cn">TRUE</span></span>
+<span>  independent <span class="op">=</span> <span class="cn">FALSE</span></span>
 <span><span class="op">)</span></span></code></pre></div>
     </div>
 
@@ -66,11 +66,11 @@ directly, with no file I/O and no database calls.</p>
 
 <dt id="arg-prior-distns-list">prior_distns_list<a class="anchor" aria-label="anchor" href="#arg-prior-distns-list"></a></dt>
 <dd><p>list of data frames (one per PFT), each with
-columns: distn, parama, paramb, n. Row names are trait names.</p></dd>
+columns: distn, parama, paramb, n. Row names are parameter names.</p></dd>
 
 
 <dt id="arg-trait-mcmc-list">trait_mcmc_list<a class="anchor" aria-label="anchor" href="#arg-trait-mcmc-list"></a></dt>
-<dd><p>list of trait MCMC results (one per PFT).
+<dd><p>list of parameter MCMC results (one per PFT).
 Each element should be a named list of <code><a href="https://rdrr.io/pkg/coda/man/mcmc.list.html" class="external-link">coda::mcmc.list</a></code> objects,
 or NULL if no MCMC results exist for that PFT.</p></dd>
 
@@ -80,8 +80,8 @@ or NULL if no MCMC results exist for that PFT.</p></dd>
 
 
 <dt id="arg-ens-sample-method">ens.sample.method<a class="anchor" aria-label="anchor" href="#arg-ens-sample-method"></a></dt>
-<dd><p>character. One of "halton", "sobol", "torus",
-"lhc", "uniform".</p></dd>
+<dd><p>character. One of "random", "uniform", "lhc",
+"halton", "sobol".</p></dd>
 
 
 <dt id="arg-sa-quantiles">sa_quantiles<a class="anchor" aria-label="anchor" href="#arg-sa-quantiles"></a></dt>
@@ -94,15 +94,17 @@ or NULL to skip SA sampling.</p></dd>
 
 
 <dt id="arg-independent">independent<a class="anchor" aria-label="anchor" href="#arg-independent"></a></dt>
-<dd><p>logical. TRUE means parameters were fitted individually
-(standard MA) and can be resampled independently. FALSE means they were
-fitted together (e.g. PDA) and correlations should be preserved.</p></dd>
+<dd><p>logical. If FALSE (default), parameters with MCMC samples
+are sampled jointly within each PFT, preserving their correlations (each
+ensemble member takes one complete MCMC draw of a PFT). If TRUE, every
+parameter is sampled independently using <code>ens.sample.method</code>,
+ignoring any joint structure.</p></dd>
 
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
     <p>named list with four elements:</p><dl><dt>trait.samples</dt>
-<dd><p>Named list by PFT, then by trait. Each leaf is a
+<dd><p>Named list by PFT, then by parameter. Each leaf is a
     numeric vector of parameter samples.</p></dd>
 
   <dt>sa.samples</dt>
