@@ -410,22 +410,22 @@ values.)</p>
 <span><span class="co">##    plus standard error of the mean:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##             Mean        SD  Naive SE Time-series SE</span></span>
-<span><span class="co">## Jmax0  1.424e+02 3.654e+01 2.983e-01      1.478e+00</span></span>
-<span><span class="co">## alpha0 2.748e-01 8.004e-02 6.535e-04      1.222e-03</span></span>
-<span><span class="co">## cp0    4.610e+01 1.216e+01 9.929e-02      3.489e-01</span></span>
-<span><span class="co">## r0     2.558e+00 1.569e+00 1.281e-02      3.851e-02</span></span>
-<span><span class="co">## tau    7.091e-03 8.993e-04 7.343e-06      9.052e-06</span></span>
-<span><span class="co">## vmax0  9.376e+01 6.690e+01 5.462e-01      1.708e+00</span></span>
+<span><span class="co">## Jmax0  1.413e+02 3.064e+01 2.502e-01      9.156e-01</span></span>
+<span><span class="co">## alpha0 2.748e-01 7.887e-02 6.439e-04      1.147e-03</span></span>
+<span><span class="co">## cp0    4.578e+01 1.320e+01 1.078e-01      4.219e-01</span></span>
+<span><span class="co">## r0     2.554e+00 1.536e+00 1.254e-02      3.894e-02</span></span>
+<span><span class="co">## tau    7.085e-03 9.009e-04 7.356e-06      1.003e-05</span></span>
+<span><span class="co">## vmax0  8.890e+01 6.575e+01 5.368e-01      2.254e+00</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## 2. Quantiles for each variable:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##             2.5%       25%       50%       75%     97.5%</span></span>
-<span><span class="co">## Jmax0  1.032e+02 1.237e+02 1.360e+02 1.504e+02 2.426e+02</span></span>
-<span><span class="co">## alpha0 1.308e-01 2.174e-01 2.711e-01 3.283e-01 4.396e-01</span></span>
-<span><span class="co">## cp0    1.427e+01 4.025e+01 4.705e+01 5.349e+01 6.796e+01</span></span>
-<span><span class="co">## r0     5.067e-01 1.378e+00 2.233e+00 3.384e+00 6.439e+00</span></span>
-<span><span class="co">## tau    5.436e-03 6.466e-03 7.052e-03 7.672e-03 8.964e-03</span></span>
-<span><span class="co">## vmax0  2.730e+01 4.889e+01 7.600e+01 1.168e+02 2.680e+02</span></span></code></pre>
+<span><span class="co">## Jmax0  1.025e+02 123.88546 1.361e+02 1.507e+02 2.226e+02</span></span>
+<span><span class="co">## alpha0 1.335e-01   0.21816 2.705e-01 3.283e-01 4.389e-01</span></span>
+<span><span class="co">## cp0    1.126e+01  39.34939 4.685e+01 5.388e+01 6.930e+01</span></span>
+<span><span class="co">## r0     5.227e-01   1.39983 2.216e+00 3.394e+00 6.363e+00</span></span>
+<span><span class="co">## tau    5.429e-03   0.00647 7.038e-03 7.655e-03 8.989e-03</span></span>
+<span><span class="co">## vmax0  2.678e+01  45.73949 7.189e+01 1.117e+02 2.473e+02</span></span></code></pre>
 <div class="sourceCode" id="cb20"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/par.html" class="external-link">par</a></span><span class="op">(</span>mfrow <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">3</span>, <span class="fl">2</span><span class="op">)</span>, mar <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">4</span>, <span class="fl">2</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu">coda</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/coda/man/gelman.plot.html" class="external-link">gelman.plot</a></span><span class="op">(</span><span class="va">fit</span><span class="op">$</span><span class="va">params</span>, auto.layout <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
@@ -435,16 +435,16 @@ values.)</p>
 <pre><code><span><span class="co">## Potential scale reduction factors:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        Point est. Upper C.I.</span></span>
-<span><span class="co">## Jmax0        1.13       1.25</span></span>
+<span><span class="co">## Jmax0        1.01       1.02</span></span>
 <span><span class="co">## alpha0       1.00       1.00</span></span>
-<span><span class="co">## cp0          1.02       1.03</span></span>
-<span><span class="co">## r0           1.01       1.03</span></span>
+<span><span class="co">## cp0          1.00       1.01</span></span>
+<span><span class="co">## r0           1.00       1.00</span></span>
 <span><span class="co">## tau          1.00       1.00</span></span>
-<span><span class="co">## vmax0        1.02       1.04</span></span>
+<span><span class="co">## vmax0        1.00       1.00</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## Multivariate psrf</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 1.02</span></span></code></pre>
+<span><span class="co">## 1</span></span></code></pre>
 <p>The ‘predict’ object can be used to perform standard predictive
 diagnostics and to construct CI around curves.</p>
 <div class="sourceCode" id="cb23"><pre class="downlit sourceCode r">
@@ -539,18 +539,18 @@ as before.</p>
 <pre><code><span><span class="co">## Potential scale reduction factors:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##           Point est. Upper C.I.</span></span>
-<span><span class="co">## Jmax0           1.09       1.24</span></span>
-<span><span class="co">## alpha0          1.30       1.85</span></span>
-<span><span class="co">## cp0             1.00       1.01</span></span>
-<span><span class="co">## r0              1.03       1.11</span></span>
+<span><span class="co">## Jmax0           1.26       1.97</span></span>
+<span><span class="co">## alpha0          1.44       2.30</span></span>
+<span><span class="co">## cp0             1.01       1.02</span></span>
+<span><span class="co">## r0              1.01       1.03</span></span>
 <span><span class="co">## tau             1.00       1.01</span></span>
-<span><span class="co">## tau.Aleaf       1.00       1.01</span></span>
-<span><span class="co">## tau.Vleaf       1.02       1.07</span></span>
-<span><span class="co">## vmax0           1.15       1.44</span></span>
+<span><span class="co">## tau.Aleaf       1.03       1.11</span></span>
+<span><span class="co">## tau.Vleaf       1.00       1.00</span></span>
+<span><span class="co">## vmax0           1.01       1.02</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## Multivariate psrf</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 1.29</span></span></code></pre>
+<span><span class="co">## 1.32</span></span></code></pre>
 <div class="sourceCode" id="cb38"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## predicted vs observed plot</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/par.html" class="external-link">par</a></span><span class="op">(</span>mfrow <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1</span>, <span class="fl">1</span><span class="op">)</span>, mar <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">4</span>, <span class="fl">2</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span></span>
@@ -702,26 +702,26 @@ Otherwise the fit and diagnostics are identical to before.</p>
 <span><span class="co">##    plus standard error of the mean:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                Mean       SD  Naive SE Time-series SE</span></span>
-<span><span class="co">## Jmax0     334.22172 13.56671 1.108e-01      0.3442339</span></span>
-<span><span class="co">## alpha0      0.19986  0.05599 4.572e-04      0.0130821</span></span>
-<span><span class="co">## betaVN      0.66750 31.73249 2.591e-01      0.3311413</span></span>
-<span><span class="co">## cp0        57.53777  2.06762 1.688e-02      0.0374604</span></span>
-<span><span class="co">## r0          0.51597  0.24159 1.973e-03      0.0038165</span></span>
-<span><span class="co">## tau         0.08116  0.01076 8.787e-05      0.0001175</span></span>
-<span><span class="co">## tau.Aleaf  17.17777  8.84789 7.224e-02      0.2910410</span></span>
-<span><span class="co">## vmax0      81.08890  5.23809 4.277e-02      0.0999132</span></span>
+<span><span class="co">## Jmax0     336.12027 14.26240 1.165e-01      0.3918211</span></span>
+<span><span class="co">## alpha0      0.15985  0.03847 3.141e-04      0.0079496</span></span>
+<span><span class="co">## betaVN      0.92055 32.02573 2.615e-01      0.3288840</span></span>
+<span><span class="co">## cp0        57.46394  2.04820 1.672e-02      0.0366306</span></span>
+<span><span class="co">## r0          0.51571  0.24098 1.968e-03      0.0036285</span></span>
+<span><span class="co">## tau         0.08092  0.01070 8.737e-05      0.0001162</span></span>
+<span><span class="co">## tau.Aleaf  19.26245  9.56003 7.806e-02      0.1910290</span></span>
+<span><span class="co">## vmax0      81.18905  5.45353 4.453e-02      0.1048334</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## 2. Quantiles for each variable:</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">##                2.5%      25%       50%       75%    97.5%</span></span>
-<span><span class="co">## Jmax0     311.52937 324.9205 332.81794 341.91785 365.1098</span></span>
-<span><span class="co">## alpha0      0.10750   0.1650   0.19160   0.22041   0.3357</span></span>
-<span><span class="co">## betaVN    -61.89998 -20.8051   0.82786  22.41570  62.1642</span></span>
-<span><span class="co">## cp0        53.44164  56.1451  57.54674  58.93650  61.5461</span></span>
-<span><span class="co">## r0          0.16395   0.3408   0.47549   0.64536   1.0959</span></span>
-<span><span class="co">## tau         0.06136   0.0736   0.08077   0.08807   0.1039</span></span>
-<span><span class="co">## tau.Aleaf   4.79415  10.7289  15.58683  21.98944  38.3443</span></span>
-<span><span class="co">## vmax0      74.44250  77.6645  79.86904  83.18686  94.3452</span></span></code></pre>
+<span><span class="co">##                2.5%       25%       50%       75%    97.5%</span></span>
+<span><span class="co">## Jmax0     312.38838 326.37125 334.54550 344.16180 369.3042</span></span>
+<span><span class="co">## alpha0      0.08462   0.13319   0.15766   0.18478   0.2385</span></span>
+<span><span class="co">## betaVN    -61.35549 -20.89107   0.93810  22.70256  63.1671</span></span>
+<span><span class="co">## cp0        53.29643  56.13691  57.45907  58.84174  61.4341</span></span>
+<span><span class="co">## r0          0.16400   0.33673   0.47620   0.65463   1.0747</span></span>
+<span><span class="co">## tau         0.06114   0.07349   0.08047   0.08776   0.1031</span></span>
+<span><span class="co">## tau.Aleaf   5.65741  12.30057  17.68154  24.49089  42.3189</span></span>
+<span><span class="co">## vmax0      74.46574  77.74260  79.90781  83.13444  95.3132</span></span></code></pre>
 <div class="sourceCode" id="cb53"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">coda</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/coda/man/gelman.plot.html" class="external-link">gelman.plot</a></span><span class="op">(</span><span class="va">fitC</span><span class="op">$</span><span class="va">params</span>, auto.layout <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
 <p><img src="ResponseCurves_files/figure-html/unnamed-chunk-18-1.png" width="100%"></p>
@@ -730,18 +730,18 @@ Otherwise the fit and diagnostics are identical to before.</p>
 <pre><code><span><span class="co">## Potential scale reduction factors:</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##           Point est. Upper C.I.</span></span>
-<span><span class="co">## Jmax0           1.00       1.01</span></span>
-<span><span class="co">## alpha0          1.39       2.15</span></span>
+<span><span class="co">## Jmax0           1.01       1.02</span></span>
+<span><span class="co">## alpha0          1.14       1.43</span></span>
 <span><span class="co">## betaVN          1.00       1.00</span></span>
-<span><span class="co">## cp0             1.00       1.01</span></span>
-<span><span class="co">## r0              1.00       1.01</span></span>
+<span><span class="co">## cp0             1.00       1.00</span></span>
+<span><span class="co">## r0              1.00       1.00</span></span>
 <span><span class="co">## tau             1.00       1.00</span></span>
-<span><span class="co">## tau.Aleaf       1.00       1.00</span></span>
-<span><span class="co">## vmax0           1.00       1.00</span></span>
+<span><span class="co">## tau.Aleaf       1.01       1.03</span></span>
+<span><span class="co">## vmax0           1.01       1.02</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## Multivariate psrf</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 1.24</span></span></code></pre>
+<span><span class="co">## 1.1</span></span></code></pre>
 <div class="sourceCode" id="cb56"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## predicted vs observed plot</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/par.html" class="external-link">par</a></span><span class="op">(</span>mfrow <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1</span>, <span class="fl">1</span><span class="op">)</span>,  mar <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">4</span>, <span class="fl">2</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span></span>
