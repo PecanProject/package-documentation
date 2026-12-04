@@ -33,7 +33,8 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.10.0.9000" id="pecansipnet-11009000">PEcAn.SIPNET 1.10.0.9000<a class="anchor" aria-label="anchor" href="#pecansipnet-11009000"></a></h2>
-<ul><li>
+<ul><li>For SIPNET v2, <code>write.config.SIPNET</code> now sets <code>soilOrgNInit</code> from <code>soil_organic_nitrogen_content</code> in a poolinitcond file if provided (#4116).</li>
+<li>
 <code>write.config.SIPNET</code> writes the leaf, wood and fine root allocations at 17 significant digits instead of 15, so allocations that sum to 1 no longer make Sipnet exit. Setting a string <code>&lt;constants&gt;</code> value no longer rounds every trait to 15 digits first, which made derived parameters like <code>aMax</code> depend in the last digit on whether any constant was set (#4285).</li>
 <li>
 <code>write_segmented_configs.SIPNET</code> now uses the soil PFT named in <code>site.pft$soil</code> for every segment, instead of always using the one named <code>soil</code>.</li>
