@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > Maintained by robots! The materials here are compiled by Github Actions from
-> source text in the [main PEcAn repository](github.com/pecanproject/pecan).
+> source text in the [main PEcAn repository](https://github.com/pecanproject/pecan).
 > Open issues and pull requests there, not here.
 
 This repository contains R package documentation, generated using pkgdown,
