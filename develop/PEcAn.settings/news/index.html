@@ -34,6 +34,8 @@
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.9.1.9000" id="pecansettings-1919000">PEcAn.settings 1.9.1.9000<a class="anchor" aria-label="anchor" href="#pecansettings-1919000"></a></h2>
 <ul><li>
+<code>createSitegroupMultiSettings(..., nSites = &lt;n&gt;)</code> now subsets correctly when given one site whose ID is numeric (#4318).</li>
+<li>
 <code><a href="../reference/check.bety.version.html">check.bety.version()</a></code> now emits its intended warning when the database has migrations unknown to this release. Previously it called <code><a href="https://rdrr.io/r/base/any.html" class="external-link">any()</a></code> on a character vector, which produced a coercion warning and then an error.</li>
 <li>New function <code><a href="../reference/future_papply.html">future_papply()</a></code> is an experimental rewrite of <code><a href="../reference/papply.html">papply()</a></code> that runs in parallel when your session configures it (by setting <code><a href="https://future.futureverse.org/reference/plan.html" class="external-link">future::plan()</a></code>. If testing goes well, <code><a href="../reference/papply.html">papply()</a></code> may adopt this behavior by default in a future release.</li>
 <li>
